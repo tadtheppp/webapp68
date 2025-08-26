@@ -1,0 +1,44 @@
+nav {
+    padding-left: 50px;
+    margin-right: 50px;
+    float: right;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: white;
+}
+img {
+    width: 150px;
+    height: 150px;
+    border: 2px;
+    border-style: solid;
+    border-color: white;
+    border-radius: 150px;
+}
+aside {
+    width: 10%;
+    padding-left: 1px;
+    margin-left: 1px;
+    float: right;
+    font-style: italic;
+    background-color: lightgray;
+    border-radius: 150px;
+}
+body{
+     font-family: Arial, sans-serif;
+    margin: 10;
+    padding: 10;
+    background-color: white;
+    color: black;
+}
+a{
+    display: inline-block;
+    padding: 20px;
+    margin-right: 10px;
+    text-decoration: none;
+    color: black;
+    border-radius: 20%;
+    transition: 0.5s;
+}
+a:hover,a:focus {
+    transition: 0.5s;
+    background-color: skyblue;
+}
